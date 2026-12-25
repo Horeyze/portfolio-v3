@@ -78,6 +78,10 @@ a{color:inherit;text-decoration:none}
 .r-golf .it:last-child{flex:1 1 calc(67.2% - var(--row-gap))}
 .r-3 .it{flex:1 1 calc(33.33% - var(--row-gap)*2/3)}
 .r-4 .it{flex:1 1 calc(25% - var(--row-gap)*3/4)}
+.r-3st{flex-wrap:nowrap;gap:calc(var(--row-gap)*0.5)}
+.r-3st .it{flex:1 1 0}
+.r-3st .stack{flex:0 0 12.5%;display:flex;flex-direction:column;gap:6px;min-width:0;cursor:zoom-in}
+.r-3st .stack img{width:100%;height:auto;display:block}
 .cap{font-size:11px;color:var(--grey);letter-spacing:2px;display:flex;justify-content:space-between;gap:16px;margin-top:14px;text-transform:uppercase}
 .cap-r{text-align:right;justify-content:flex-end}
 
@@ -106,6 +110,9 @@ a{color:inherit;text-decoration:none}
   :root{--row-gap:14px;--sec-py:56px;--pad-x:clamp(20px,5.5vw,28px)}
   .hero,.about,.sec,.foot{padding-left:var(--pad-x);padding-right:var(--pad-x)}
   .row{margin-left:calc(-1*var(--pad-x));margin-right:calc(-1*var(--pad-x))}
+  .r-3st{flex-wrap:nowrap;gap:6px}
+  .r-3st .it{flex:1 1 0}
+  .r-3st .stack{flex:0 0 18%;gap:4px}
   .r-3 .it,.r-4 .it{flex:1 1 calc(50% - var(--row-gap)/2)}
   .hero h1{font-size:clamp(48px,16vw,80px)}
   .navlinks{gap:20px}
@@ -194,19 +201,25 @@ a{color:inherit;text-decoration:none}
       <div class="it"><img src="assets/img/p-6-3-new.jpg" alt="视觉项目 06-3" loading="eager"></div>
     </div>
 
-        <div class="row r-3">
+        <div class="row r-3st">
       <div class="it"><img src="assets/img/p-7-new-1.jpg" alt="视觉项目 07-1" loading="eager"></div>
       <div class="it"><img src="assets/img/p-7-new-2.jpg" alt="视觉项目 07-2" loading="eager"></div>
       <div class="it"><img src="assets/img/p-7-new-3.jpg" alt="视觉项目 07-3" loading="eager"></div>
-    </div>
-    <div class="row r-1-1">
-      <div class="it"><img src="assets/img/p-7-2.jpg" alt="视觉项目 07-4" loading="eager"></div>
-      <div class="it"><img src="assets/img/p-7-3.jpg" alt="视觉项目 07-5" loading="eager"></div>
+      <div class="stack">
+        <img src="assets/img/p-7-2.jpg" alt="视觉项目 07-4" loading="eager">
+        <img src="assets/img/p-7-3.jpg" alt="视觉项目 07-5" loading="eager">
+      </div>
     </div>
 
         <div class="row r-1-1">
       <div class="it"><img src="assets/img/p-9-1.jpg" alt="视觉项目 09-1" loading="eager"></div>
       <div class="it"><img src="assets/img/p-9-2.jpg" alt="视觉项目 09-2" loading="eager"></div>
+    </div>
+
+    <div class="row r-3">
+      <div class="it"><img src="assets/img/p-10m-1.jpg" alt="男装拍摄 1" loading="eager"></div>
+      <div class="it"><img src="assets/img/p-10m-2.jpg" alt="男装拍摄 2" loading="eager"></div>
+      <div class="it"><img src="assets/img/p-10m-3.jpg" alt="男装拍摄 3" loading="eager"></div>
     </div>
 
     <div class="row r-full">
