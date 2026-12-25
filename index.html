@@ -82,6 +82,12 @@ a{color:inherit;text-decoration:none}
 .r-3st .it{flex:1 1 0}
 .r-3st .stack{flex:0 0 12.5%;display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;align-self:stretch;cursor:zoom-in}
 .r-3st .stack img{width:100%;height:auto;display:block}
+.mock{flex-wrap:nowrap;align-items:center;justify-content:center;gap:4px;--ph:clamp(90px,15vw,215px)}
+.mock .it{flex:0 0 auto;min-width:0}
+.mock .shot{height:var(--ph);aspect-ratio:3/4}
+.mock .shot img{width:100%;height:100%;object-fit:cover}
+.mock .phone{height:calc(var(--ph)*1.9);aspect-ratio:894/1800;margin:0 calc(var(--ph)*-0.06);z-index:2}
+.mock .phone img{width:100%;height:100%;object-fit:contain;background:none}
 .cap{font-size:11px;color:var(--grey);letter-spacing:2px;display:flex;justify-content:space-between;gap:16px;margin-top:14px;text-transform:uppercase}.cap-r{text-align:right;justify-content:flex-end}
 .it-cap{display:block;font-size:11px;letter-spacing:2.6px;color:#B3B3B3;margin:0 0 10px}
 
@@ -195,11 +201,11 @@ a{color:inherit;text-decoration:none}
       <div class="it"><img src="assets/img/p-5-2.jpg" alt="视觉项目 05-2" loading="eager"></div>
     </div>
 
-        <div class="row r-4">
-      <div class="it"><img src="assets/img/p-6-1.jpg" alt="视觉项目 06-1" loading="eager"></div>
-      <div class="it"><img src="assets/img/p-6-2.jpg" alt="视觉项目 06-2" loading="eager"></div>
-      <div class="it"><img src="assets/img/p-6-3-new.jpg" alt="视觉项目 06-3" loading="eager"></div>
-      <div class="it"><img src="assets/img/p-6-4.jpg" alt="视觉项目 06-4 社媒发布样机" loading="eager"></div>
+        <div class="row mock">
+      <div class="it shot"><img src="assets/img/p-6-1.jpg" alt="视觉项目 06-1" loading="eager"></div>
+      <div class="it shot"><img src="assets/img/p-6-2.jpg" alt="视觉项目 06-2" loading="eager"></div>
+      <div class="it phone"><img src="assets/img/p-6-4.jpg" alt="视觉项目 06-4 社媒发布样机" loading="eager"></div>
+      <div class="it shot"><img src="assets/img/p-6-3-new.jpg" alt="视觉项目 06-3" loading="eager"></div>
     </div>
 
         <div class="row r-3st">
